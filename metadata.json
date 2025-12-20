@@ -1,0 +1,5 @@
+{
+  "name": "Gestora",
+  "description": "Sistema de gestão financeira focado em Angola (KZ), com painéis para usuários e administradores, relatórios detalhados e funcionamento offline.",
+  "requestFramePermissions": []
+}
